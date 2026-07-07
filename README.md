@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-F5B84A.svg" alt="License: CC BY 4.0 / MIT" /></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-2026.05.0-0B0B0C.svg" alt="Version 2026.05.0" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.0-0B0B0C.svg" alt="Version 0.1.0" /></a>
   <a href="https://github.com/amcheste/alanchester-brand"><img src="https://img.shields.io/badge/Family-CAM%20Brand%20System-0B0B0C.svg" alt="Family: CAM Brand System" /></a>
 </p>
 
@@ -47,7 +47,7 @@ Colors, fonts, and sizes: **[`docs/tokens.md`](docs/tokens.md)**.
 
 ## Repository layout
 
-```
+```text
 avatar/   circle-crop avatars at 80, 200, 460, 1024 px + source SVG
 social/   1280 × 640 social preview card (PNG) + HTML source
 cli/      splash banner for the CLI wrapper (PNG) + HTML source
